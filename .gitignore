@@ -1,0 +1,13 @@
+# Ignore virtual environments
+venv/
+.env/
+
+# Ignore Gradio cache
+.gradio/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore OS files
+.DS_Store
